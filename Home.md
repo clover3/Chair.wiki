@@ -7,7 +7,16 @@ Welcome to the Chair wiki!
 * classification_model_fn.py
 
 
+# NLI Explain New codes
 
+* explain/runner/train_only_nli.py
+  * `def train_nli()`
+* explain/runner/eval_accuracy.py
+  * `def eval_nli()`
+* explain/train_ex.py
+  * Core implementation of the explain training. 
+    * `class ExplainTrainer`
+    * `class ExplainTrainerM `
 
 # Robust Adhoc Related
 * tlm/training/runner/run_ranking_estimator.py : Entry point
